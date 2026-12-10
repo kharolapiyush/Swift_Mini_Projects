@@ -4,20 +4,10 @@ A hands-on collection of SwiftUI projects covering essential iOS development con
 
 **39 Projects · 16 Learning Topics · 211 Swift Files**
 
-## App Previews
-
-| State & Binding | Swift Charts |
-| --- | --- |
-| <img src="docs/screenshots/bindings.png" width="240"> | <img src="docs/screenshots/charts.png" width="240"> |
-
-| Shopping List | Student Form |
-| --- | --- |
-| <img src="docs/screenshots/shopping-list.png" width="240"> | <img src="docs/screenshots/student-form.png" width="240"> |
-
 ## Learning Roadmap
 
 | No. | Topic | Concepts |
-| --- | --- | --- |
+|---|---|---|
 | 01 | [Stacks & Layouts](Projects/01_StacksAndLayouts) | Grid, layouts, modifiers |
 | 02 | [Grids & Lazy Views](Projects/02_GridsAndLazyViews) | LazyVStack, LazyVGrid |
 | 03 | [Dynamic Views](Projects/03_DynamicViews) | Collections, dynamic content |
@@ -65,8 +55,6 @@ swiftui-practice-labs/
 │   ├── ...
 │   └── 16_DataModelsAndPersistence/
 ├── Endgame.xcworkspace/
-├── docs/
-│   └── screenshots/
 └── README.md
 ```
 
@@ -88,11 +76,11 @@ The repository has been reorganized and statically validated. Full Xcode build v
 
 ## Maintainer
 
-**Aditya Bhardwaj**
+**Piyush Kharola**
 
 B.Tech Computer Science & Engineering | iOS Development
 
-[GitHub](https://github.com/Aditya-xcity) · [Portfolio](https://adityaweb.xyz)
+[GitHub Profile](YOUR_GITHUB_PROFILE_LINK)
 
 ---
 
